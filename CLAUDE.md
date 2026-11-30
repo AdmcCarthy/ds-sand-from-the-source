@@ -6,7 +6,7 @@ Voice, working rules and dataset terms follow Idiom (`CORE.md`, `DATASETS.md`, `
 
 A SubScout story on present-day source-to-sink in North-east Europe: catchments, bedrock budgets, sediment flux and sand quality, with Britain and Ireland, Norway, Sweden and Finland and the continental lowlands compared. Owner: Adam McCarthy. The analysis lives in the private `source-to-sink` repo; this repo holds the narrative and small derived extracts only.
 
-- Built with SubScout (github.com/AdmcCarthy/core-subscout); follow its CLAUDE.md and styleguide. `uv run --project ../core-subscout subscout build story --out _site`.
+- Built with SubScout (github.com/AdmcCarthy/core-subscout); follow its CLAUDE.md and styleguide. `uv run --project ../core-subscout python -m subscout build story --out _site`.
 - Every number in `story/story.md` is a `{{ metric }}` from `story/story.py`; no digits typed into prose.
 - The extracts in `story/data/` and the figure images are finished files written into this repo by the author's private pipeline; this repo does not regenerate them. After the pipeline changes they are rewritten there, then rebuild here. Frames: North-east Europe (the lead), North Sea, Norwegian Sea. A catchment on two frames is counted once, on the North-east Europe frame. The terrain classes (Britain and Ireland, Norway, Sweden and Finland, continental lowlands) are set by centroid in the extractor; `compare.csv` holds the per-terrain totals.
 - No map polygon leaves the private repos; the page serves statistics only. The North-east Europe frame draws on the PIG and IGME 5000 maps whose terms are not confirmed; `DATA-LICENCE.md` says so and must keep saying so until they are.

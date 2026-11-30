@@ -22,7 +22,7 @@ Reservoir sand is somebody's hillside. Around the North Sea there are three kind
 ## Build
 
 ```
-uv run --project ../core-subscout subscout build story --out _site
+uv run --project ../core-subscout python -m subscout build story --out _site
 python ../core-subscout/scripts/readability.py _site
 ```
 
